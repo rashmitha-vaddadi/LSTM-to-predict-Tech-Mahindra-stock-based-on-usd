@@ -1,0 +1,15 @@
+{
+    "python.defaultInterpreterPath": "C:\\Users\\HP\\anaconda3\\python.exe",
+    "python.terminal.activateEnvironment": true,
+    "terminal.integrated.env.windows": {
+        "CONDA_PREFIX": "C:\\Users\\HP\\anaconda3",
+        "PATH": "C:\\Users\\HP\\anaconda3;C:\\Users\\HP\\anaconda3\\Scripts;C:\\Users\\HP\\anaconda3\\Library\\bin;${env:PATH}"
+    },
+    "terminal.integrated.profiles.windows": {
+        "PowerShell (Conda)": {
+            "source": "PowerShell",
+            "icon": "terminal-powershell"
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "PowerShell (Conda)"
+}
